@@ -24,7 +24,7 @@ Expected result: message about successful saving appear
 
 Actual result: message about successful saving NOT appear
 
-#Bag report
+#Bug report
 
 Severity: Minor
 
